@@ -1,0 +1,10 @@
+# Segredos e dados pessoais: nunca versionar
+.env
+*.db
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
